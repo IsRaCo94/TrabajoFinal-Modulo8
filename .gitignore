@@ -1,0 +1,22 @@
+# Archivos Markdown
+*.md
+
+# Capturas de pantalla e imagenes
+*.png
+*.webp
+
+# Carpetas de dependencias de Node
+**/node_modules/
+node_modules/
+
+# Directorios de compilación local
+**/dist/
+dist/
+**/build/
+build/
+
+# Logs y temporales
+*.log
+.DS_Store
+.vscode/
+.idea/
